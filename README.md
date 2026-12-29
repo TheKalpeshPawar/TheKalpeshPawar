@@ -6,7 +6,7 @@ I like learning by contributing to real-world problems.
 ---
 
 ## About Me
-- Exploring **Kotlin Multiplatform (KMP)** and **modern Android development** with Jetpack Compose and Services
+- Exploring **Kotlin Multiplatform (KMP)** and **modern Android development** with Jetpack Compose
 - Passionate about building scalable and secure mobile applications
 - Always trying to understand how things work under the hood
 
